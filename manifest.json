@@ -4,7 +4,8 @@
   "version": "1.2.0",
 
 
-  "description": "High-performance TTS for Antigravity. Press Ctrl+Alt+S to auto-read text.",
+  "description": "High-performance TTS for Antigravity. Press Ctrl+Shift+S to auto-read text.",
+
   "permissions": [
     "activeTab",
     "scripting",
@@ -33,9 +34,10 @@
   "commands": {
     "read-highlight": {
       "suggested_key": {
-        "default": "Ctrl+Alt+S",
-        "mac": "Command+Alt+S"
+        "default": "Ctrl+Shift+S",
+        "mac": "Alt+Shift+S"
       },
+
       "description": "Read highlighted text out loud"
     }
   }
