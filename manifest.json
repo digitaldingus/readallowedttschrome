@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "ReadAllowed TTS",
+  "version": "1.2.0",
+
+
+  "description": "High-performance TTS for Antigravity. Press Ctrl+Alt+S to auto-read text.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tts"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "128": "icons/128.png"
+  },
+  "commands": {
+    "read-highlight": {
+      "suggested_key": {
+        "default": "Ctrl+Alt+S",
+        "mac": "Command+Alt+S"
+      },
+      "description": "Read highlighted text out loud"
+    }
+  }
+}
