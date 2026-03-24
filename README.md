@@ -1,6 +1,7 @@
 # 🔊 ReadAllowed TTS (Google Chrome Edition)
 
-High-performance Text-to-Speech (TTS) assistant designed for seamless, barrier-free content reading. Just highlight any text, click the popup, and listen comfortably without clutter.
+High-performance Text-to-Speech (TTS) assistant designed for the **Antigravity** developer suite for seamless, barrier-free content reading. Just highlight any text, click the popup, and listen comfortably without clutter.
+
 
 ---
 
